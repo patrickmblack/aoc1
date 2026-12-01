@@ -1,4 +1,4 @@
-# Advent of Code Day 1 Attempt
+# Advent of Code Day 1 - Part One and Two Solution
 from collections import Counter
 import math
 
